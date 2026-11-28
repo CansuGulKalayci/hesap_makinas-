@@ -20,3 +20,6 @@ Visual Studio ile `HesapMakinesi.csproj` dosyasını açıp **F5**'e bas.
 
 ## Teknolojiler
 C#, .NET 8, Windows Forms
+
+## Ekran Görüntüsü
+![Hesap Makinesi](hesap_makinası.png)
